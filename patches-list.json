@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.29.3",
+  "version": "1.29.4",
   "patches": [
     {
       "name": "Change version code",
@@ -110,7 +110,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.10.2.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -162,7 +162,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.10.2.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -268,7 +268,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.614",
+              "version": "1.621",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -318,7 +318,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "11.10.0.3",
+              "version": "11.10.2.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -357,7 +357,7 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Unlocks all premium features (1.614 max — newer versions ship VM-enforced PairIP).",
+      "description": "Unlocks all premium features.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -372,7 +372,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.614",
+              "version": "1.621",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,

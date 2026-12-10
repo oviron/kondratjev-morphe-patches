@@ -1,3 +1,10 @@
+## [1.29.4](https://github.com/oviron/kondratjev-morphe-patches/compare/v1.29.3...v1.29.4) (2026-12-10)
+
+### 🚀 Updated App Support
+
+* **fatsecret:** update to 11.10.2.1 ([6604ee9](https://github.com/oviron/kondratjev-morphe-patches/commit/6604ee9bbb98b0856d45d85a35cf30756abf10a1))
+* **lyfta:** update to 1.621 ([fcf385f](https://github.com/oviron/kondratjev-morphe-patches/commit/fcf385f97d8bfe506053a8724931bc52c81b3b44))
+
 ## [1.29.3](https://github.com/kondratjev/morphe-patches/compare/v1.29.2...v1.29.3) (2026-11-26)
 
 ### 🐛 Bug Fixes
