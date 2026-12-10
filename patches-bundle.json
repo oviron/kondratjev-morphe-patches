@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-10T13:56:00",
-  "description": "## [1.29.4](https://github.com/oviron/kondratjev-morphe-patches/compare/v1.29.3...v1.29.4) (2026-12-10)\n\n### 🚀 Updated App Support\n\n* **fatsecret:** update to 11.10.2.1 ([6604ee9](https://github.com/oviron/kondratjev-morphe-patches/commit/6604ee9bbb98b0856d45d85a35cf30756abf10a1))\n* **lyfta:** update to 1.621 ([fcf385f](https://github.com/oviron/kondratjev-morphe-patches/commit/fcf385f97d8bfe506053a8724931bc52c81b3b44))",
-  "download_url": "https://github.com/oviron/kondratjev-morphe-patches/releases/download/v1.29.4/patches-1.29.4.mpp",
+  "created_at": "2026-12-10T14:14:57",
+  "description": "## [1.29.5](https://github.com/oviron/kondratjev-morphe-patches/compare/v1.29.4...v1.29.5) (2026-12-10)\n\n### 🚀 Updated App Support\n\n* **fatsecret:** update to 11.11.0.1 ([33d0a38](https://github.com/oviron/kondratjev-morphe-patches/commit/33d0a38c965503d859bd7089d2a05cb34bf148c1))",
+  "download_url": "https://github.com/oviron/kondratjev-morphe-patches/releases/download/v1.29.5/patches-1.29.5.mpp",
   "signature_download_url": "",
-  "version": "1.29.4"
+  "version": "1.29.5"
 }
